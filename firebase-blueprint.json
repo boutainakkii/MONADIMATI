@@ -1,0 +1,279 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private personal profile and monthly budget settings for a user.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "description": "User full display name.",
+          "maxLength": 100
+        },
+        "email": {
+          "type": "string",
+          "description": "User private email address.",
+          "maxLength": 150
+        },
+        "salary": {
+          "type": "number",
+          "description": "Monthly base salary amount."
+        },
+        "salaryDate": {
+          "type": "string",
+          "description": "Text note describing when salary is received.",
+          "maxLength": 100
+        },
+        "currency": {
+          "type": "string",
+          "description": "Preferred currency symbol or code.",
+          "enum": ["د.ج", "EUR", "USD"]
+        },
+        "savingsGoal": {
+          "type": "number",
+          "description": "Monthly savings target amount."
+        },
+        "spendingLimit": {
+          "type": "number",
+          "description": "Monthly maximum spending limit."
+        },
+        "savingsDeposits": {
+          "type": "number",
+          "description": "Cumulative total saved deposits."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when profile was last updated."
+        }
+      },
+      "required": [
+        "uid",
+        "name",
+        "email",
+        "salary",
+        "salaryDate",
+        "currency",
+        "savingsGoal",
+        "spendingLimit",
+        "savingsDeposits",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Transaction": {
+      "title": "Transaction",
+      "description": "An income or expense transaction logged by the user.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "description": "Transaction description.",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "amount": {
+          "type": "number",
+          "description": "Positive transaction amount."
+        },
+        "date": {
+          "type": "string",
+          "description": "Transaction date in YYYY-MM-DD format.",
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "category": {
+          "type": "string",
+          "description": "Arabic spending or income category.",
+          "enum": [
+            "الإيجار",
+            "الطعام",
+            "المواصلات",
+            "التسوق",
+            "التعليم",
+            "الصحة",
+            "الفواتير",
+            "الترفيه",
+            "أخرى",
+            "دخل"
+          ]
+        },
+        "type": {
+          "type": "string",
+          "description": "Whether transaction is income or expense.",
+          "enum": ["income", "expense"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when transaction was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when transaction was last updated."
+        }
+      },
+      "required": [
+        "ownerId",
+        "title",
+        "amount",
+        "date",
+        "category",
+        "type",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UpcomingExpense": {
+      "title": "UpcomingExpense",
+      "description": "A planned upcoming bill or expense with priority and paid status.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "description": "Upcoming expense name.",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "amount": {
+          "type": "number",
+          "description": "Positive planned amount."
+        },
+        "date": {
+          "type": "string",
+          "description": "Expected payment date in YYYY-MM-DD format.",
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "category": {
+          "type": "string",
+          "description": "Expense category.",
+          "enum": [
+            "الفواتير",
+            "الإيجار",
+            "الطعام",
+            "المواصلات",
+            "التسوق",
+            "التعليم",
+            "الصحة",
+            "الترفيه",
+            "أخرى"
+          ]
+        },
+        "priority": {
+          "type": "string",
+          "description": "Priority level.",
+          "enum": ["عالية", "متوسطة", "منخفضة"]
+        },
+        "status": {
+          "type": "string",
+          "description": "Payment status.",
+          "enum": ["مدفوع", "غير مدفوع"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when upcoming expense was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when upcoming expense was last updated."
+        }
+      },
+      "required": [
+        "ownerId",
+        "name",
+        "amount",
+        "date",
+        "category",
+        "priority",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "SavingsEntry": {
+      "title": "SavingsEntry",
+      "description": "A dated savings deposit recorded by the user.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "amount": {
+          "type": "number",
+          "description": "Positive savings deposit amount."
+        },
+        "note": {
+          "type": "string",
+          "description": "Optional note about the deposit.",
+          "maxLength": 160
+        },
+        "date": {
+          "type": "string",
+          "description": "Deposit date in YYYY-MM-DD format.",
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when deposit was created."
+        }
+      },
+      "required": [
+        "ownerId",
+        "amount",
+        "note",
+        "date",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile and monthly budget settings (strict owner-only access)."
+    },
+    "/users/{userId}/transactions/{transactionId}": {
+      "schema": { "$ref": "#/entities/Transaction" },
+      "description": "User income and expense transactions (owner-only subcollection)."
+    },
+    "/users/{userId}/upcoming/{upcomingId}": {
+      "schema": { "$ref": "#/entities/UpcomingExpense" },
+      "description": "User planned upcoming bills and payment statuses (owner-only subcollection)."
+    },
+    "/users/{userId}/savingsEntries/{entryId}": {
+      "schema": { "$ref": "#/entities/SavingsEntry" },
+      "description": "User dated savings deposit entries for growth chart tracking."
+    }
+  }
+}

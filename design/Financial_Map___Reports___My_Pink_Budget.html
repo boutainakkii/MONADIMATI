@@ -1,0 +1,494 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الخريطة والتقارير — ميزانيتي الوردية</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="16ed6c87a6267aa7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pastel-pink': '#F6DCE5',
+        'light-beige': '#F5EFE6',
+        'warm-cream': '#FFF9F3',
+        'dusty-rose': '#D99BAF',
+        'dark-brown': '#55434A',
+        'soft-white': '#FFFFFF',
+        'primary': '#824F61',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#D99BAF',
+        'on-primary-soft': '#340D1E',
+        'primary-container': '#F6DCE5',
+        'on-primary-container': '#4D2233',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#55434A',
+        'surface': '#FFF9F3',
+        'on-surface': '#55434A',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#55434A',
+        'surface-muted': '#F5EFE6',
+        'on-surface-muted': '#55434A',
+        'on-surface-variant': '#6D5960',
+        'outline': '#D9C0C9',
+        'outline-subtle': '#E7E2D9',
+        'success': '#3E6B48',
+        'on-success': '#FFFFFF',
+        'success-container': '#E4F2E6',
+        'on-success-container': '#1E3D25',
+        'warning': '#9A6324',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDF1DF',
+        'on-warning-container': '#4D2F0D',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Amiri"', 'sans-serif'],
+        'headline': ['"Amiri"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Cairo"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Desktop Sidebar -->
+    <aside class="hidden lg:flex lg:w-64 lg:shrink-0 bg-light-beige border-l border-outline-subtle min-h-screen flex-col justify-between p-gutter-lg">
+      <div class="flex flex-col gap-gutter-xl">
+        <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm text-on-surface">
+          <span class="w-10 h-10 rounded-full bg-gradient-to-br from-pastel-pink to-dusty-rose text-on-primary-soft inline-flex items-center justify-center shadow-sm">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"></path>
+            </svg>
+          </span>
+          <div>
+            <span class="font-headline text-headline-sm text-on-surface block">ميزانيتي الوردية</span>
+            <span class="font-label text-label-sm text-on-surface-variant block">مفكرة مالية شخصية</span>
+          </div>
+        </a>
+
+        <nav aria-label="التنقل الرئيسي" class="flex flex-col gap-gutter-xs">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span class="font-label text-label-lg">لوحة القيادة</span>
+          </a>
+          <a href="../personal-information/PersonalInformation.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span class="font-label text-label-lg">معلوماتي الشخصية</span>
+          </a>
+          <a href="../upcoming-expenses/UpcomingExpenses.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+            <span class="font-label text-label-lg">المصاريف القادمة</span>
+          </a>
+          <a href="FinancialMapReports.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary shadow-sm">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">pie_chart</span>
+            <span class="font-label text-label-lg">الخريطة والتقارير</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <div class="rounded-xl bg-gradient-to-br from-pastel-pink to-warm-cream border border-outline-subtle p-gutter-md">
+          <div class="flex items-center gap-gutter-xs text-primary mb-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+            <span class="font-label text-label-sm">رسالة تحفيزية</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface text-pretty">كل توفير صغير يصنع فرقاً!</p>
+        </div>
+
+        <a href="../personal-information/PersonalInformation.html" class="flex items-center gap-gutter-sm p-gutter-sm rounded-xl bg-surface-card border border-outline-subtle hover:border-primary-soft transition-colors duration-state-change">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSMEqkaYAgWbAfBP7qmKnScaAr56TjPTfrzWotaGzVvinfm2z6OCeIjypShicyLs5P_H1o6t8ForSAu0eQfJQZ9psm0zrAJTvxWcFWE9qtNboLlvceYcDepsjJ6__x7uDpDPeRi2dGQsWa2844eLKDzQinXEVCVmZUg0ihfrmJ_INIvNzT6Mnt0xyx_OeCVIUgUD8uAqoofAaOb2Eyk9lCQ9DNuIc3lMy4GFKA10qmQm7bjp8DsrNR" alt="الصورة الشخصية" class="w-10 h-10 rounded-full object-cover shrink-0" data-stitch-original-src="4f2ba96b7cd2b9f0===../../images/profile_avatar.jpg">
+          <div class="min-w-0">
+            <p class="font-label text-label-lg text-on-surface" id="sidebar-user-name">حسابي الشخصي</p>
+            <p class="font-label text-label-sm text-on-surface-variant" id="sidebar-currency-label">العملة: د.ج</p>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="lg:hidden bg-surface-card border-b border-outline-subtle px-gutter-md py-gutter-sm flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-8 h-8 rounded-full bg-gradient-to-br from-pastel-pink to-dusty-rose text-on-primary-soft inline-flex items-center justify-center">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"></path>
+            </svg>
+          </span>
+          <span class="font-headline text-headline-sm text-on-surface">ميزانيتي الوردية</span>
+        </div>
+        <a href="../personal-information/PersonalInformation.html" aria-label="معلوماتي الشخصية">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSMEqkaYAgWbAfBP7qmKnScaAr56TjPTfrzWotaGzVvinfm2z6OCeIjypShicyLs5P_H1o6t8ForSAu0eQfJQZ9psm0zrAJTvxWcFWE9qtNboLlvceYcDepsjJ6__x7uDpDPeRi2dGQsWa2844eLKDzQinXEVCVmZUg0ihfrmJ_INIvNzT6Mnt0xyx_OeCVIUgUD8uAqoofAaOb2Eyk9lCQ9DNuIc3lMy4GFKA10qmQm7bjp8DsrNR" alt="الصورة الشخصية" class="w-8 h-8 rounded-full object-cover border border-outline" data-stitch-original-src="4f2ba96b7cd2b9f0===../../images/profile_avatar.jpg">
+        </a>
+      </header>
+
+      <main class="flex-1 w-full max-w-6xl mx-auto px-gutter-md py-gutter-lg lg:px-gutter-xl lg:py-gutter-xl pb-24 lg:pb-gutter-xl flex flex-col gap-gutter-lg">
+        <!-- Header & Report Period Toggle -->
+        <section class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-md">
+          <div>
+            <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-on-surface">الخريطة والتقارير المالية</h1>
+            <p class="font-body text-body-md text-on-surface-variant">افهمي عاداتك في الإنفاق من خلال رسوم بيانية واضحة بألوان وردية وبيج هادئة.</p>
+          </div>
+          <div class="inline-flex rounded-full bg-light-beige p-gutter-xs border border-outline-subtle self-start">
+            <button id="tab-monthly" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md">التقرير الشهري</button>
+            <button id="tab-weekly" type="button" class="px-gutter-md py-gutter-xs rounded-full text-on-surface font-label text-label-md">التقرير الأسبوعي</button>
+          </div>
+        </section>
+
+        <!-- Highlights Row: Highest Spending Category + Month-over-Month Comparison -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+          <article class="h-full bg-gradient-to-br from-pastel-pink to-light-beige rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div>
+              <span class="font-label text-label-md text-on-primary-container">أعلى فئة إنفاقاً</span>
+              <h2 class="font-headline text-headline-lg text-on-surface" id="highest-cat-name">لا توجد بيانات</h2>
+              <p class="font-body text-body-md text-on-surface-variant tabular-nums" id="highest-cat-detail">أضيفي مصاريف لعرض أعلى فئة إنفاقاً</p>
+            </div>
+            <span class="w-12 h-12 rounded-full bg-surface-card text-primary inline-flex items-center justify-center shadow-sm shrink-0">
+              <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+            </span>
+          </article>
+
+          <article class="h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div>
+              <span class="font-label text-label-md text-on-surface-variant">مقارنة الشهر الحالي بالسابق</span>
+              <h2 class="font-headline text-headline-lg text-on-surface tabular-nums" id="mom-delta">0 د.ج</h2>
+              <p class="font-body text-body-md text-on-surface-variant" id="mom-note">سيتم احتساب المقارنة تلقائياً عند توفر بيانات شهرين</p>
+            </div>
+            <span class="w-12 h-12 rounded-full bg-success-container text-on-success-container inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">trending_down</span>
+            </span>
+          </article>
+        </section>
+
+        <!-- Monthly Spending Pie Chart & Category Distribution -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <article class="lg:col-span-5 bg-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col items-center justify-between gap-gutter-md">
+            <div class="w-full flex items-center justify-between">
+              <h2 class="font-headline text-headline-sm text-on-surface">توزيع المصاريف الدائري</h2>
+              <span class="font-label text-label-sm text-on-surface-variant" id="pie-period-label">ديسمبر 2026</span>
+            </div>
+            <div class="relative flex items-center justify-center my-gutter-sm">
+              <svg id="spending-pie-svg" width="220" height="220" viewBox="0 0 220 220" aria-label="مخطط دائري للإنفاق الشهري"></svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+                <span class="font-label text-label-sm text-on-surface-variant">الإجمالي</span>
+                <span class="font-headline text-headline-sm text-on-surface tabular-nums" id="pie-center-total">0 د.ج</span>
+              </div>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant text-center">كل توفير صغير يصنع فرقاً!</p>
+          </article>
+
+          <article class="lg:col-span-7 bg-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-sm text-on-surface">خريطة الإنفاق حسب الفئة</h2>
+            <div id="category-breakdown" class="flex flex-col gap-gutter-md"></div>
+          </article>
+        </section>
+
+        <!-- Income vs Expenses & Savings Growth Charts -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+          <article class="bg-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-sm text-on-surface">الدخل الشهري مقابل المصاريف</h2>
+              <div class="flex items-center gap-gutter-md font-label text-label-sm text-on-surface-variant">
+                <span class="inline-flex items-center gap-gutter-xs"><span class="w-2.5 h-2.5 rounded-full bg-pastel-pink border border-outline"></span> الدخل</span>
+                <span class="inline-flex items-center gap-gutter-xs"><span class="w-2.5 h-2.5 rounded-full bg-primary"></span> المصاريف</span>
+              </div>
+            </div>
+            <div id="income-expense-chart" class="w-full overflow-x-auto"></div>
+          </article>
+
+          <article class="bg-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-sm text-on-surface">نمو المدخرات</h2>
+              <span id="savings-growth-badge" class="px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">0%</span>
+            </div>
+            <div id="savings-growth-chart" class="w-full overflow-x-auto"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav aria-label="التنقل على الجوال" class="fixed bottom-0 inset-x-0 z-40 bg-surface-card border-t border-outline-subtle px-gutter-sm py-gutter-xs flex items-center justify-around lg:hidden">
+    <a href="../dashboard/Dashboard.html" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+      <span class="font-label text-label-sm">الرئيسية</span>
+    </a>
+    <a href="../personal-information/PersonalInformation.html" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+      <span class="font-label text-label-sm">حسابي</span>
+    </a>
+    <a href="../upcoming-expenses/UpcomingExpenses.html" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_month</span>
+      <span class="font-label text-label-sm">القادمة</span>
+    </a>
+    <a href="FinancialMapReports.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-primary">
+      <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">pie_chart</span>
+      <span class="font-label text-label-sm">التقارير</span>
+    </a>
+  </nav>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = 'my_pink_budget_ar_v1';
+      var DEFAULT_STATE = {
+        profile: { name: '', salary: 0, currency: 'د.ج' },
+        transactions: [],
+        savingsDeposits: 0
+      };
+
+      function loadState() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return JSON.parse(JSON.stringify(DEFAULT_STATE));
+      }
+
+      var state = loadState();
+      var mode = 'monthly';
+      var palette = ['#824F61', '#D99BAF', '#F6DCE5', '#C4A69D', '#A18B93', '#D9C0C9', '#E7E2D9'];
+
+      function fmtMoney(n) {
+        return Number(n || 0).toLocaleString('en-US') + ' ' + (state.profile.currency || 'د.ج');
+      }
+
+      function renderCharts() {
+        document.getElementById('sidebar-user-name').textContent = state.profile.name || 'حسابي الشخصي';
+        document.getElementById('sidebar-currency-label').textContent = 'العملة: ' + (state.profile.currency || 'د.ج');
+
+        var expenses = state.transactions.filter(function (t) { return t.type === 'expense'; });
+        if (mode === 'weekly') {
+          expenses = expenses.filter(function (t) { return t.date >= '2026-12-18'; });
+          document.getElementById('pie-period-label').textContent = 'هذا الأسبوع';
+        } else {
+          document.getElementById('pie-period-label').textContent = 'ديسمبر 2026';
+        }
+
+        var byCat = {};
+        expenses.forEach(function (t) {
+          byCat[t.category] = (byCat[t.category] || 0) + Number(t.amount);
+        });
+        var entries = Object.keys(byCat).map(function (k) { return { name: k, amount: byCat[k] }; });
+        entries.sort(function (a, b) { return b.amount - a.amount; });
+
+        var total = entries.reduce(function (s, e) { return s + e.amount; }, 0);
+        document.getElementById('pie-center-total').textContent = fmtMoney(total);
+
+        if (entries.length > 0) {
+          var top = entries[0];
+          var topPct = total > 0 ? Math.round((top.amount / total) * 100) : 0;
+          document.getElementById('highest-cat-name').textContent = top.name;
+          document.getElementById('highest-cat-detail').textContent = fmtMoney(top.amount) + ' · ' + topPct + '% من الإنفاق';
+        } else {
+          document.getElementById('highest-cat-name').textContent = 'لا توجد بيانات';
+          document.getElementById('highest-cat-detail').textContent = 'أضيفي مصاريف لعرض أعلى فئة إنفاقاً';
+        }
+
+        var svg = document.getElementById('spending-pie-svg');
+        var cx = 110, cy = 110, r = 82, circ = 2 * Math.PI * r;
+        if (entries.length === 0) {
+          svg.innerHTML = '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="none" stroke="#E7E2D9" stroke-width="26" />';
+        } else {
+          var offset = 0;
+          var circles = entries.map(function (e, idx) {
+            var frac = total > 0 ? e.amount / total : 0;
+            var dash = frac * circ;
+            var color = palette[idx % palette.length];
+            var el = '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="none" stroke="' + color + '" stroke-width="26" stroke-dasharray="' + dash + ' ' + circ + '" stroke-dashoffset="' + (-offset) + '" transform="rotate(-90 110 110)" />';
+            offset += dash;
+            return el;
+          });
+          svg.innerHTML = circles.join('');
+        }
+
+        var breakdown = document.getElementById('category-breakdown');
+        if (entries.length === 0) {
+          breakdown.innerHTML = '<div class="py-gutter-xl text-center text-on-surface-variant font-body text-body-md">لا توجد مصاريف مسجلة في هذه الفترة لعرض توزيع الفئات.</div>';
+        } else {
+          breakdown.innerHTML = entries.map(function (e, idx) {
+            var pct = total > 0 ? Math.round((e.amount / total) * 100) : 0;
+            var color = palette[idx % palette.length];
+            return '<div class="flex flex-col gap-gutter-xs">' +
+              '<div class="flex items-center justify-between font-label text-label-md">' +
+                '<span class="inline-flex items-center gap-gutter-sm text-on-surface">' +
+                  '<span class="w-3 h-3 rounded-full" style="background-color:' + color + '"></span>' +
+                  e.name +
+                '</span>' +
+                '<span class="text-on-surface tabular-nums">' + fmtMoney(e.amount) + ' (' + pct + '%)</span>' +
+              '</div>' +
+              '<div class="w-full h-2.5 rounded-full bg-surface-muted overflow-hidden">' +
+                '<div class="h-full rounded-full" style="width:' + pct + '%; background-color:' + color + '"></div>' +
+              '</div>' +
+            '</div>';
+          }).join('');
+        }
+
+        var monthKeys = [
+          { key: '2026-09', label: 'سبتمبر' },
+          { key: '2026-10', label: 'أكتوبر' },
+          { key: '2026-11', label: 'نوفمبر' },
+          { key: '2026-12', label: 'ديسمبر' }
+        ];
+        var months = monthKeys.map(function (mk) {
+          var monthTx = state.transactions.filter(function (t) { return t.date && t.date.indexOf(mk.key) === 0; });
+          var inc = monthTx.filter(function (t) { return t.type === 'income'; }).reduce(function (s, t) { return s + Number(t.amount); }, 0);
+          if (mk.key === '2026-12') inc += Number(state.profile.salary || 0);
+          var exp = monthTx.filter(function (t) { return t.type === 'expense'; }).reduce(function (s, t) { return s + Number(t.amount); }, 0);
+          return { label: mk.label, inc: inc, exp: exp };
+        });
+
+        var novExp = months[2].exp;
+        var decExp = months[3].exp;
+        if (novExp > 0) {
+          var diff = decExp - novExp;
+          var diffPct = Math.round((Math.abs(diff) / novExp) * 100);
+          document.getElementById('mom-delta').textContent = (diff > 0 ? '+' : '') + fmtMoney(diff);
+          document.getElementById('mom-note').textContent = diff <= 0
+            ? 'إنفاق أقل بنسبة ' + diffPct + '% مقارنة بشهر نوفمبر (' + fmtMoney(novExp) + ')'
+            : 'إنفاق أعلى بنسبة ' + diffPct + '% مقارنة بشهر نوفمبر (' + fmtMoney(novExp) + ')';
+        } else {
+          document.getElementById('mom-delta').textContent = fmtMoney(0);
+          document.getElementById('mom-note').textContent = 'سيتم احتساب المقارنة تلقائياً عند توفر بيانات شهرين';
+        }
+
+        var maxVal = Math.max.apply(null, months.map(function (m) { return Math.max(m.inc, m.exp); }));
+        var ieContainer = document.getElementById('income-expense-chart');
+        if (maxVal <= 0) {
+          ieContainer.innerHTML = '<div class="py-gutter-xl text-center text-on-surface-variant font-body text-body-md">أضيفي دخلاً أو مصاريف لعرض الرسم البياني.</div>';
+        } else {
+          var barsSvg = '<svg viewBox="0 0 420 180" class="w-full h-44">' +
+            months.map(function (m, i) {
+              var x = 35 + i * 95;
+              var incH = Math.round((m.inc / maxVal) * 120);
+              var expH = Math.round((m.exp / maxVal) * 120);
+              return '<rect x="' + x + '" y="' + (140 - incH) + '" width="24" height="' + incH + '" rx="6" fill="#F6DCE5" stroke="#D9C0C9"/>' +
+                '<rect x="' + (x + 28) + '" y="' + (140 - expH) + '" width="24" height="' + expH + '" rx="6" fill="#824F61"/>' +
+                '<text x="' + (x + 26) + '" y="164" text-anchor="middle" fill="#6D5960" font-size="12" font-family="Cairo, sans-serif">' + m.label + '</text>';
+            }).join('') +
+          '</svg>';
+          ieContainer.innerHTML = barsSvg;
+        }
+
+        var currentSav = Number(state.savingsDeposits || 0);
+        var savBadge = document.getElementById('savings-growth-badge');
+        var savContainer = document.getElementById('savings-growth-chart');
+        if (currentSav <= 0) {
+          savBadge.textContent = '0%';
+          savContainer.innerHTML = '<div class="py-gutter-xl text-center text-on-surface-variant font-body text-body-md">لا توجد مدخرات مسجلة بعد لعرض منحنى النمو.</div>';
+        } else {
+          savBadge.textContent = fmtMoney(currentSav);
+          var savPoints = [
+            { label: 'أغسطس', val: 0 },
+            { label: 'سبتمبر', val: 0 },
+            { label: 'أكتوبر', val: 0 },
+            { label: 'نوفمبر', val: 0 },
+            { label: 'ديسمبر', val: currentSav }
+          ];
+          var coords = savPoints.map(function (p, i) {
+            var x = 35 + i * 85;
+            var y = 135 - Math.round((p.val / currentSav) * 105);
+            return { x: x, y: y, label: p.label, val: p.val };
+          });
+          var poly = coords.map(function (c) { return c.x + ',' + c.y; }).join(' ');
+          var area = '35,140 ' + poly + ' ' + coords[coords.length - 1].x + ',140';
+          var savSvg = '<svg viewBox="0 0 420 180" class="w-full h-44">' +
+            '<polygon points="' + area + '" fill="#F6DCE5" opacity="0.55"/>' +
+            '<polyline points="' + poly + '" fill="none" stroke="#824F61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>' +
+            coords.map(function (c) {
+              return '<circle cx="' + c.x + '" cy="' + c.y + '" r="5" fill="#FFFFFF" stroke="#824F61" stroke-width="2.5"/>' +
+                '<text x="' + c.x + '" y="164" text-anchor="middle" fill="#6D5960" font-size="12" font-family="Cairo, sans-serif">' + c.label + '</text>';
+            }).join('') +
+          '</svg>';
+          savContainer.innerHTML = savSvg;
+        }
+      }
+
+      document.getElementById('tab-monthly').addEventListener('click', function () {
+        mode = 'monthly';
+        document.getElementById('tab-monthly').className = 'px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md';
+        document.getElementById('tab-weekly').className = 'px-gutter-md py-gutter-xs rounded-full text-on-surface font-label text-label-md';
+        renderCharts();
+      });
+
+      document.getElementById('tab-weekly').addEventListener('click', function () {
+        mode = 'weekly';
+        document.getElementById('tab-weekly').className = 'px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md';
+        document.getElementById('tab-monthly').className = 'px-gutter-md py-gutter-xs rounded-full text-on-surface font-label text-label-md';
+        renderCharts();
+      });
+
+      renderCharts();
+    })();
+  </script>
+
+
+</body></html>

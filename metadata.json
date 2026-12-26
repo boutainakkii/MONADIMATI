@@ -1,0 +1,6 @@
+{
+  "name": "ميزانيتي الوردية — My Pink Budget",
+  "description": "مفكرة مالية شخصية باللغة العربية لتتبع الراتب، المصاريف، المدخرات، المصاريف القادمة، والتقارير المالية بألوان وردية وبيج هادئة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

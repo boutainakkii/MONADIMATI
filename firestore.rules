@@ -1,0 +1,346 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net (Default Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Reusable Hardened Helpers
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isVerifiedOwner(userId) {
+      return isVerified() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidDateString(d) {
+      return d is string && d.size() == 10 && d.matches('^\\d{4}-\\d{2}-\\d{2}$');
+    }
+
+    function isValidCurrency(c) {
+      return c in ['د.ج', 'EUR', 'USD'];
+    }
+
+    function isValidTxCategory(c) {
+      return c in [
+        'الإيجار',
+        'الطعام',
+        'المواصلات',
+        'التسوق',
+        'التعليم',
+        'الصحة',
+        'الفواتير',
+        'الترفيه',
+        'أخرى',
+        'دخل'
+      ];
+    }
+
+    function isValidUpcomingCategory(c) {
+      return c in [
+        'الفواتير',
+        'الإيجار',
+        'الطعام',
+        'المواصلات',
+        'التسوق',
+        'التعليم',
+        'الصحة',
+        'الترفيه',
+        'أخرى'
+      ];
+    }
+
+    function isValidPriority(p) {
+      return p in ['عالية', 'متوسطة', 'منخفضة'];
+    }
+
+    function isValidStatus(s) {
+      return s in ['مدفوع', 'غير مدفوع'];
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll([
+        'uid',
+        'name',
+        'email',
+        'salary',
+        'salaryDate',
+        'currency',
+        'savingsGoal',
+        'spendingLimit',
+        'savingsDeposits',
+        'createdAt',
+        'updatedAt'
+      ]) &&
+      data.keys().hasOnly([
+        'uid',
+        'name',
+        'email',
+        'salary',
+        'salaryDate',
+        'currency',
+        'savingsGoal',
+        'spendingLimit',
+        'savingsDeposits',
+        'createdAt',
+        'updatedAt'
+      ]) &&
+      data.uid is string && data.uid == userId && data.uid == request.auth.uid && isValidId(data.uid) &&
+      data.name is string && data.name.size() <= 100 &&
+      data.email is string && data.email.size() <= 150 &&
+      data.salary is number && data.salary >= 0 && data.salary <= 1000000000 &&
+      data.salaryDate is string && data.salaryDate.size() <= 100 &&
+      isValidCurrency(data.currency) &&
+      data.savingsGoal is number && data.savingsGoal >= 0 && data.savingsGoal <= 1000000000 &&
+      data.spendingLimit is number && data.spendingLimit >= 0 && data.spendingLimit <= 1000000000 &&
+      data.savingsDeposits is number && data.savingsDeposits >= 0 && data.savingsDeposits <= 1000000000 &&
+      data.createdAt is timestamp &&
+      data.updatedAt is timestamp;
+    }
+
+    function isValidTransaction(data, userId) {
+      return data.keys().hasAll([
+        'ownerId',
+        'title',
+        'amount',
+        'date',
+        'category',
+        'type',
+        'createdAt',
+        'updatedAt'
+      ]) &&
+      data.keys().hasOnly([
+        'ownerId',
+        'title',
+        'amount',
+        'date',
+        'category',
+        'type',
+        'createdAt',
+        'updatedAt'
+      ]) &&
+      data.ownerId is string && data.ownerId == userId && data.ownerId == request.auth.uid && isValidId(data.ownerId) &&
+      data.title is string && data.title.size() >= 1 && data.title.size() <= 160 &&
+      data.amount is number && data.amount > 0 && data.amount <= 1000000000 &&
+      isValidDateString(data.date) &&
+      isValidTxCategory(data.category) &&
+      data.type in ['income', 'expense'] &&
+      data.createdAt is timestamp &&
+      data.updatedAt is timestamp;
+    }
+
+    function isValidUpcomingExpense(data, userId) {
+      return data.keys().hasAll([
+        'ownerId',
+        'name',
+        'amount',
+        'date',
+        'category',
+        'priority',
+        'status',
+        'createdAt',
+        'updatedAt'
+      ]) &&
+      data.keys().hasOnly([
+        'ownerId',
+        'name',
+        'amount',
+        'date',
+        'category',
+        'priority',
+        'status',
+        'createdAt',
+        'updatedAt'
+      ]) &&
+      data.ownerId is string && data.ownerId == userId && data.ownerId == request.auth.uid && isValidId(data.ownerId) &&
+      data.name is string && data.name.size() >= 1 && data.name.size() <= 160 &&
+      data.amount is number && data.amount > 0 && data.amount <= 1000000000 &&
+      isValidDateString(data.date) &&
+      isValidUpcomingCategory(data.category) &&
+      isValidPriority(data.priority) &&
+      isValidStatus(data.status) &&
+      data.createdAt is timestamp &&
+      data.updatedAt is timestamp;
+    }
+
+    function isValidSavingsEntry(data, userId) {
+      return data.keys().hasAll([
+        'ownerId',
+        'amount',
+        'note',
+        'date',
+        'createdAt'
+      ]) &&
+      data.keys().hasOnly([
+        'ownerId',
+        'amount',
+        'note',
+        'date',
+        'createdAt'
+      ]) &&
+      data.ownerId is string && data.ownerId == userId && data.ownerId == request.auth.uid && isValidId(data.ownerId) &&
+      data.amount is number && data.amount > 0 && data.amount <= 1000000000 &&
+      data.note is string && data.note.size() <= 160 &&
+      isValidDateString(data.date) &&
+      data.createdAt is timestamp;
+    }
+
+    function parentUserExists(userId) {
+      return exists(/databases/$(database)/documents/users/$(userId));
+    }
+
+    // 1. User Profile & Financial Settings (Strict PII Isolation: Owner Only)
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if false;
+      allow create: if isVerifiedOwner(userId) &&
+        isValidId(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isVerifiedOwner(userId) &&
+        isValidId(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().uid == existing().uid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time && (
+          // Action: Update Profile Settings
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'name',
+            'email',
+            'salary',
+            'salaryDate',
+            'currency',
+            'savingsGoal',
+            'spendingLimit',
+            'updatedAt'
+          ]) ||
+          // Action: Quick Salary Update
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'salary',
+            'updatedAt'
+          ]) ||
+          // Action: Adjust Cumulative Savings Deposits
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'savingsDeposits',
+            'updatedAt'
+          ])
+        );
+      allow delete: if false;
+
+      // 2. Transactions Subcollection
+      match /transactions/{transactionId} {
+        allow get: if isValidId(userId) && isValidId(transactionId) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isVerifiedOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(transactionId) &&
+          isValidTransaction(incoming(), userId) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time &&
+          parentUserExists(userId);
+        allow update: if isVerifiedOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(transactionId) &&
+          isValidTransaction(incoming(), userId) &&
+          incoming().ownerId == existing().ownerId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'title',
+            'amount',
+            'date',
+            'category',
+            'type',
+            'updatedAt'
+          ]);
+        allow delete: if isVerifiedOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(transactionId) &&
+          existing().ownerId == request.auth.uid;
+      }
+
+      // 3. Upcoming Expenses Subcollection
+      match /upcoming/{upcomingId} {
+        allow get: if isValidId(userId) && isValidId(upcomingId) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isVerifiedOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(upcomingId) &&
+          isValidUpcomingExpense(incoming(), userId) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time &&
+          parentUserExists(userId);
+        allow update: if isVerifiedOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(upcomingId) &&
+          isValidUpcomingExpense(incoming(), userId) &&
+          incoming().ownerId == existing().ownerId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time && (
+            // Action: Toggle Paid / Unpaid Status
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'status',
+              'updatedAt'
+            ]) ||
+            // Action: Full Edit
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'name',
+              'amount',
+              'date',
+              'category',
+              'priority',
+              'status',
+              'updatedAt'
+            ])
+          );
+        allow delete: if isVerifiedOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(upcomingId) &&
+          existing().ownerId == request.auth.uid;
+      }
+
+      // 4. Savings Entries Subcollection (Atomically synced with parent savingsDeposits)
+      match /savingsEntries/{entryId} {
+        allow get: if isValidId(userId) && isValidId(entryId) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isVerifiedOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(entryId) &&
+          isValidSavingsEntry(incoming(), userId) &&
+          incoming().createdAt == request.time &&
+          parentUserExists(userId) &&
+          getAfter(/databases/$(database)/documents/users/$(userId)).data.updatedAt == request.time;
+        allow update: if false;
+        allow delete: if isVerifiedOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(entryId) &&
+          existing().ownerId == request.auth.uid &&
+          getAfter(/databases/$(database)/documents/users/$(userId)).data.updatedAt == request.time;
+      }
+    }
+  }
+}

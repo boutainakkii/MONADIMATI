@@ -1,0 +1,733 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة القيادة — ميزانيتي الوردية</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="16ed6c87a6267aa7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pastel-pink': '#F6DCE5',
+        'light-beige': '#F5EFE6',
+        'warm-cream': '#FFF9F3',
+        'dusty-rose': '#D99BAF',
+        'dark-brown': '#55434A',
+        'soft-white': '#FFFFFF',
+        'primary': '#824F61',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#D99BAF',
+        'on-primary-soft': '#340D1E',
+        'primary-container': '#F6DCE5',
+        'on-primary-container': '#4D2233',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#55434A',
+        'surface': '#FFF9F3',
+        'on-surface': '#55434A',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#55434A',
+        'surface-muted': '#F5EFE6',
+        'on-surface-muted': '#55434A',
+        'on-surface-variant': '#6D5960',
+        'outline': '#D9C0C9',
+        'outline-subtle': '#E7E2D9',
+        'success': '#3E6B48',
+        'on-success': '#FFFFFF',
+        'success-container': '#E4F2E6',
+        'on-success-container': '#1E3D25',
+        'warning': '#9A6324',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDF1DF',
+        'on-warning-container': '#4D2F0D',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Amiri"', 'sans-serif'],
+        'headline': ['"Amiri"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Cairo"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Desktop Sidebar -->
+    <aside class="hidden lg:flex lg:w-64 lg:shrink-0 bg-light-beige border-l border-outline-subtle min-h-screen flex-col justify-between p-gutter-lg">
+      <div class="flex flex-col gap-gutter-xl">
+        <a href="Dashboard.html" class="flex items-center gap-gutter-sm text-on-surface">
+          <span class="w-10 h-10 rounded-full bg-gradient-to-br from-pastel-pink to-dusty-rose text-on-primary-soft inline-flex items-center justify-center shadow-sm">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"></path>
+            </svg>
+          </span>
+          <div>
+            <span class="font-headline text-headline-sm text-on-surface block">ميزانيتي الوردية</span>
+            <span class="font-label text-label-sm text-on-surface-variant block">مفكرة مالية شخصية</span>
+          </div>
+        </a>
+
+        <nav aria-label="التنقل الرئيسي" class="flex flex-col gap-gutter-xs">
+          <a href="Dashboard.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary shadow-sm">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dashboard</span>
+            <span class="font-label text-label-lg">لوحة القيادة</span>
+          </a>
+          <a href="../personal-information/PersonalInformation.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span class="font-label text-label-lg">معلوماتي الشخصية</span>
+          </a>
+          <a href="../upcoming-expenses/UpcomingExpenses.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+            <span class="font-label text-label-lg">المصاريف القادمة</span>
+          </a>
+          <a href="../financial-map-reports/FinancialMapReports.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">pie_chart</span>
+            <span class="font-label text-label-lg">الخريطة والتقارير</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <div class="rounded-xl bg-gradient-to-br from-pastel-pink to-warm-cream border border-outline-subtle p-gutter-md">
+          <div class="flex items-center gap-gutter-xs text-primary mb-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+            <span class="font-label text-label-sm">رسالة تحفيزية</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface text-pretty">كل توفير صغير يصنع فرقاً!</p>
+        </div>
+
+        <a href="../personal-information/PersonalInformation.html" class="flex items-center gap-gutter-sm p-gutter-sm rounded-xl bg-surface-card border border-outline-subtle hover:border-primary-soft transition-colors duration-state-change">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSMEqkaYAgWbAfBP7qmKnScaAr56TjPTfrzWotaGzVvinfm2z6OCeIjypShicyLs5P_H1o6t8ForSAu0eQfJQZ9psm0zrAJTvxWcFWE9qtNboLlvceYcDepsjJ6__x7uDpDPeRi2dGQsWa2844eLKDzQinXEVCVmZUg0ihfrmJ_INIvNzT6Mnt0xyx_OeCVIUgUD8uAqoofAaOb2Eyk9lCQ9DNuIc3lMy4GFKA10qmQm7bjp8DsrNR" alt="الصورة الشخصية" class="w-10 h-10 rounded-full object-cover shrink-0" data-stitch-original-src="4f2ba96b7cd2b9f0===../../images/profile_avatar.jpg">
+          <div class="min-w-0">
+            <p class="font-label text-label-lg text-on-surface" id="sidebar-user-name">حسابي الشخصي</p>
+            <p class="font-label text-label-sm text-on-surface-variant" id="sidebar-currency-label">العملة: د.ج</p>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Mobile Top Bar -->
+      <header class="lg:hidden bg-surface-card border-b border-outline-subtle px-gutter-md py-gutter-sm flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-8 h-8 rounded-full bg-gradient-to-br from-pastel-pink to-dusty-rose text-on-primary-soft inline-flex items-center justify-center">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"></path>
+            </svg>
+          </span>
+          <span class="font-headline text-headline-sm text-on-surface">ميزانيتي الوردية</span>
+        </div>
+        <a href="../personal-information/PersonalInformation.html" aria-label="معلوماتي الشخصية">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSMEqkaYAgWbAfBP7qmKnScaAr56TjPTfrzWotaGzVvinfm2z6OCeIjypShicyLs5P_H1o6t8ForSAu0eQfJQZ9psm0zrAJTvxWcFWE9qtNboLlvceYcDepsjJ6__x7uDpDPeRi2dGQsWa2844eLKDzQinXEVCVmZUg0ihfrmJ_INIvNzT6Mnt0xyx_OeCVIUgUD8uAqoofAaOb2Eyk9lCQ9DNuIc3lMy4GFKA10qmQm7bjp8DsrNR" alt="الصورة الشخصية" class="w-8 h-8 rounded-full object-cover border border-outline" data-stitch-original-src="4f2ba96b7cd2b9f0===../../images/profile_avatar.jpg">
+        </a>
+      </header>
+
+      <main class="flex-1 w-full max-w-6xl mx-auto px-gutter-md py-gutter-lg lg:px-gutter-xl lg:py-gutter-xl pb-24 lg:pb-gutter-xl flex flex-col gap-gutter-lg">
+        <!-- Page Header & Quick Actions -->
+        <section class="flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs text-primary">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_florist</span>
+              <span class="font-label text-label-md text-on-surface-variant">مفكرتي المالية الشخصية</span>
+            </div>
+            <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-on-surface text-balance" id="welcome-heading">مرحباً بعودتك!</h1>
+            <p class="font-body text-body-md text-on-surface-variant">كل توفير صغير يصنع فرقاً! إليك ملخص ميزانيتك لهذا الشهر.</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <label class="flex items-center gap-gutter-xs bg-surface-card border border-outline-subtle rounded-full px-gutter-md py-gutter-xs shadow-sm">
+              <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">calendar_today</span>
+              <select id="month-year-select" aria-label="اختر الشهر والسنة" class="bg-transparent border-0 text-label-lg font-label text-on-surface focus:ring-0 py-gutter-xs pl-gutter-lg">
+                <option value="2026-12" selected>ديسمبر 2026</option>
+                <option value="2026-11">نوفمبر 2026</option>
+                <option value="2026-10">أكتوبر 2026</option>
+              </select>
+            </label>
+
+            <!-- COMPONENT: button-with-icon -->
+            <button id="btn-open-expense" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary shadow-sm hover:bg-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">إضافة مصروف</span>
+            </button>
+
+            <!-- COMPONENT: button-with-icon-soft -->
+            <button id="btn-open-income" data-component-id="button-with-icon-soft" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-primary-container text-on-primary-container border border-outline hover:bg-primary-soft hover:text-on-primary-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">إضافة دخل</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Monthly Salary Card + Three Summary Cards -->
+        <section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-gutter-md items-stretch">
+          <!-- Monthly Salary Card -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-gradient-to-br from-pastel-pink to-light-beige text-on-surface rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary-container">الراتب الشهري</h2>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant" id="salary-date-note">لم يحدد بعد</p>
+              </div>
+              <span class="w-9 h-9 rounded-full bg-surface-card text-primary inline-flex items-center justify-center shadow-sm">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">payments</span>
+              </span>
+            </header>
+            <div>
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums" id="card-salary-value">0 د.ج</p>
+            </div>
+            <footer>
+              <button id="btn-edit-salary" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-card text-on-surface border border-outline-subtle hover:border-primary text-label-md font-label transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">edit</span>
+                <span>تعديل الراتب</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Remaining Balance -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-card text-on-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant">الرصيد المتبقي</h2>
+              <span class="w-9 h-9 rounded-full bg-primary-container text-on-primary-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+              </span>
+            </header>
+            <div>
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums" id="card-balance-value">0 د.ج</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" id="card-balance-note">بعد مصاريف ومدخرات الشهر</p>
+            </div>
+          </article>
+
+          <!-- Total Expenses -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-card text-on-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant">إجمالي المصاريف</h2>
+              <span class="w-9 h-9 rounded-full bg-surface-muted text-on-surface inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+              </span>
+            </header>
+            <div>
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums" id="card-expenses-value">0 د.ج</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" id="card-expenses-note">الحد الشهري: غير محدد</p>
+            </div>
+          </article>
+
+          <!-- Total Savings -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-card text-on-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant">إجمالي المدخرات</h2>
+              <span class="w-9 h-9 rounded-full bg-success-container text-on-success-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">savings</span>
+              </span>
+            </header>
+            <div>
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums" id="card-savings-value">0 د.ج</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" id="card-savings-note">الهدف: غير محدد</p>
+            </div>
+          </article>
+        </section>
+
+        <!-- Monthly Budget Progress + Visual Summary -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Budget Progress Bar -->
+          <article class="lg:col-span-7 bg-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 class="font-headline text-headline-sm text-on-surface">تقدّم الميزانية الشهرية</h2>
+                <p class="font-body text-body-md text-on-surface-variant">متابعة مصاريفك مقارنة بالحد الشهري المحدد</p>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md tabular-nums" id="budget-percent-badge">0% مستخدم</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="w-full h-4 rounded-full bg-surface-muted overflow-hidden p-gutter-xs">
+                <div id="budget-progress-fill" class="h-full rounded-full bg-gradient-to-l from-dusty-rose to-primary transition-transform duration-surface-enter" style="width: 0%;"></div>
+              </div>
+              <div class="flex items-center justify-between text-label-md font-label text-on-surface-variant tabular-nums">
+                <span id="progress-spent-label">المصروف: 0 د.ج</span>
+                <span id="progress-limit-label">الحد: 0 د.ج</span>
+              </div>
+            </div>
+
+            <div class="rounded-lg bg-gradient-to-l from-warm-cream to-light-beige border border-outline-subtle p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">stars</span>
+                <p class="font-body text-body-md text-on-surface" id="budget-encouragement">حدّدي راتبكِ وحد الإنفاق الشهري للبدء في متابعة ميزانيتكِ.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Visual Summary of Income, Expenses & Savings -->
+          <article class="lg:col-span-5 bg-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-headline text-headline-sm text-on-surface">الملخص البصري الشهري</h2>
+              <a href="../financial-map-reports/FinancialMapReports.html" class="font-label text-label-md text-primary hover:underline">الخريطة الكاملة</a>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md" id="visual-summary-bars">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between font-label text-label-md">
+                  <span class="text-on-surface">الدخل</span>
+                  <span class="text-on-surface tabular-nums" id="summary-income-amt">0 د.ج</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-surface-muted overflow-hidden">
+                  <div id="summary-income-bar" class="h-full rounded-full bg-primary-soft" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between font-label text-label-md">
+                  <span class="text-on-surface">المصاريف</span>
+                  <span class="text-on-surface tabular-nums" id="summary-expenses-amt">0 د.ج</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-surface-muted overflow-hidden">
+                  <div id="summary-expenses-bar" class="h-full rounded-full bg-primary" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between font-label text-label-md">
+                  <span class="text-on-surface">المدخرات</span>
+                  <span class="text-on-surface tabular-nums" id="summary-savings-amt">0 د.ج</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-surface-muted overflow-hidden">
+                  <div id="summary-savings-bar" class="h-full rounded-full bg-success" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- Recent Transactions with Filters -->
+        <section class="bg-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-headline-md text-on-surface">أحدث المعاملات</h2>
+              <p class="font-body text-body-md text-on-surface-variant">تصفية حسب الفئة أو التاريخ، مع إمكانية التعديل أو الحذف</p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <select id="filter-category" aria-label="تصفية حسب الفئة" class="rounded-full bg-surface border border-outline px-gutter-md py-gutter-xs font-label text-label-md text-on-surface focus:border-primary focus:ring-primary">
+                <option value="All">كل الفئات</option>
+                <option value="الإيجار">الإيجار</option>
+                <option value="الطعام">الطعام</option>
+                <option value="المواصلات">المواصلات</option>
+                <option value="التسوق">التسوق</option>
+                <option value="التعليم">التعليم</option>
+                <option value="الصحة">الصحة</option>
+                <option value="الفواتير">الفواتير</option>
+                <option value="الترفيه">الترفيه</option>
+                <option value="أخرى">أخرى</option>
+                <option value="دخل">دخل</option>
+              </select>
+
+              <input id="filter-date" type="date" aria-label="تصفية حسب التاريخ" class="rounded-full bg-surface border border-outline px-gutter-md py-gutter-xs font-label text-label-md text-on-surface focus:border-primary focus:ring-primary">
+
+              <button id="btn-clear-filters" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-muted text-on-surface-variant hover:text-on-surface font-label text-label-md">إعادة ضبط</button>
+            </div>
+          </div>
+
+          <div id="transactions-list" class="flex flex-col divide-y divide-outline-subtle"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav aria-label="التنقل على الجوال" class="fixed bottom-0 inset-x-0 z-40 bg-surface-card border-t border-outline-subtle px-gutter-sm py-gutter-xs flex items-center justify-around lg:hidden">
+    <a href="Dashboard.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-primary">
+      <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dashboard</span>
+      <span class="font-label text-label-sm">الرئيسية</span>
+    </a>
+    <a href="../personal-information/PersonalInformation.html" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+      <span class="font-label text-label-sm">حسابي</span>
+    </a>
+    <a href="../upcoming-expenses/UpcomingExpenses.html" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_month</span>
+      <span class="font-label text-label-sm">القادمة</span>
+    </a>
+    <a href="../financial-map-reports/FinancialMapReports.html" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">pie_chart</span>
+      <span class="font-label text-label-sm">التقارير</span>
+    </a>
+  </nav>
+
+  <!-- Add / Edit Transaction Modal -->
+  <div id="tx-modal" hidden class="fixed inset-0 z-50 bg-dark-brown/40 flex items-center justify-center p-gutter-md">
+    <div class="bg-surface-card rounded-xl border border-outline-subtle shadow-lg w-full max-w-md p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h3 id="tx-modal-title" class="font-headline text-headline-md text-on-surface">إضافة مصروف</h3>
+        <button id="btn-close-modal" type="button" aria-label="إغلاق النافذة" class="w-9 h-9 rounded-full bg-surface-muted text-on-surface inline-flex items-center justify-center hover:bg-primary-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <form id="tx-form" class="flex flex-col gap-gutter-md">
+        <input type="hidden" id="tx-id">
+        <input type="hidden" id="tx-type" value="expense">
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-surface">الوصف</span>
+          <input id="tx-title" type="text" required placeholder="مثال: تسوق البقالة الأسبوعي" class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-primary">
+        </label>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface">المبلغ (د.ج)</span>
+            <input id="tx-amount" type="number" min="1" step="1" required placeholder="2500" class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md tabular-nums focus:border-primary focus:ring-primary">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface">التاريخ</span>
+            <input id="tx-date" type="date" required class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-primary">
+          </label>
+        </div>
+
+        <label class="flex flex-col gap-gutter-xs" id="tx-category-wrap">
+          <span class="font-label text-label-md text-on-surface">الفئة</span>
+          <select id="tx-category" class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-primary">
+            <option value="الطعام">الطعام</option>
+            <option value="الإيجار">الإيجار</option>
+            <option value="المواصلات">المواصلات</option>
+            <option value="التسوق">التسوق</option>
+            <option value="التعليم">التعليم</option>
+            <option value="الصحة">الصحة</option>
+            <option value="الفواتير">الفواتير</option>
+            <option value="الترفيه">الترفيه</option>
+            <option value="أخرى">أخرى</option>
+            <option value="دخل">دخل</option>
+          </select>
+        </label>
+
+        <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+          <button id="btn-cancel-modal" type="button" class="px-gutter-lg py-gutter-sm rounded-full bg-surface-muted text-on-surface font-label text-label-lg">إلغاء</button>
+          <button type="submit" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg shadow-sm hover:bg-on-primary-container">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+            <span>حفظ المعاملة</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Edit Salary Modal -->
+  <div id="salary-modal" hidden class="fixed inset-0 z-50 bg-dark-brown/40 flex items-center justify-center p-gutter-md">
+    <div class="bg-surface-card rounded-xl border border-outline-subtle shadow-lg w-full max-w-sm p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h3 class="font-headline text-headline-md text-on-surface">تعديل الراتب الشهري</h3>
+        <button id="btn-close-salary" type="button" aria-label="إغلاق نافذة الراتب" class="w-9 h-9 rounded-full bg-surface-muted text-on-surface inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <form id="salary-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-surface">الراتب الشهري (د.ج)</span>
+          <input id="salary-input" type="number" min="0" step="100" required class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md tabular-nums focus:border-primary focus:ring-primary">
+        </label>
+        <div class="flex items-center justify-end gap-gutter-sm">
+          <button id="btn-cancel-salary" type="button" class="px-gutter-lg py-gutter-sm rounded-full bg-surface-muted text-on-surface font-label text-label-lg">إلغاء</button>
+          <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg shadow-sm">حفظ الراتب</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = 'my_pink_budget_ar_v1';
+      var DEFAULT_STATE = {
+        profile: {
+          name: '',
+          email: '',
+          salary: 0,
+          salaryDate: '',
+          currency: 'د.ج',
+          savingsGoal: 0,
+          spendingLimit: 0
+        },
+        transactions: [],
+        savingsDeposits: 0,
+        upcoming: []
+      };
+
+      function loadState() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return JSON.parse(JSON.stringify(DEFAULT_STATE));
+      }
+
+      function saveState(next) {
+        state = next;
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      var state = loadState();
+      var categoryIcons = {
+        'الإيجار': 'home',
+        'الطعام': 'restaurant',
+        'المواصلات': 'directions_car',
+        'التسوق': 'shopping_bag',
+        'التعليم': 'school',
+        'الصحة': 'favorite',
+        'الفواتير': 'receipt_long',
+        'الترفيه': 'movie',
+        'أخرى': 'category',
+        'دخل': 'star'
+      };
+
+      function fmtMoney(n) {
+        return Number(n || 0).toLocaleString('en-US') + ' ' + (state.profile.currency || 'د.ج');
+      }
+
+      function render() {
+        var extraIncome = state.transactions
+          .filter(function (t) { return t.type === 'income'; })
+          .reduce(function (sum, t) { return sum + Number(t.amount); }, 0);
+        var totalIncome = Number(state.profile.salary || 0) + extraIncome;
+        var totalExpenses = state.transactions
+          .filter(function (t) { return t.type === 'expense'; })
+          .reduce(function (sum, t) { return sum + Number(t.amount); }, 0);
+        var totalSavings = Number(state.savingsDeposits || 0);
+        var remainingBalance = totalIncome - totalExpenses - totalSavings;
+        var limit = Number(state.profile.spendingLimit || 0);
+        var savingsGoal = Number(state.profile.savingsGoal || 0);
+        var pct = limit > 0 ? Math.min(100, Math.round((totalExpenses / limit) * 100)) : 0;
+
+        document.getElementById('sidebar-user-name').textContent = state.profile.name || 'حسابي الشخصي';
+        document.getElementById('sidebar-currency-label').textContent = 'العملة: ' + (state.profile.currency || 'د.ج');
+        document.getElementById('card-salary-value').textContent = fmtMoney(state.profile.salary);
+        document.getElementById('salary-date-note').textContent = state.profile.salaryDate || 'لم يحدد بعد';
+        document.getElementById('card-balance-value').textContent = fmtMoney(remainingBalance);
+        document.getElementById('card-expenses-value').textContent = fmtMoney(totalExpenses);
+        document.getElementById('card-expenses-note').textContent = limit > 0 ? ('الحد الشهري: ' + fmtMoney(limit)) : 'الحد الشهري: غير محدد';
+        document.getElementById('card-savings-value').textContent = fmtMoney(totalSavings);
+        document.getElementById('card-savings-note').textContent = savingsGoal > 0 ? ('الهدف: ' + fmtMoney(savingsGoal) + ' / شهر') : 'الهدف: غير محدد';
+
+        document.getElementById('budget-percent-badge').textContent = pct + '% مستخدم';
+        document.getElementById('budget-progress-fill').style.width = pct + '%';
+        document.getElementById('progress-spent-label').textContent = 'المصروف: ' + fmtMoney(totalExpenses);
+        document.getElementById('progress-limit-label').textContent = 'الحد: ' + fmtMoney(limit);
+
+        var leftInLimit = limit - totalExpenses;
+        if (limit <= 0) {
+          document.getElementById('budget-encouragement').textContent = 'حدّدي راتبكِ وحد الإنفاق الشهري للبدء في متابعة ميزانيتكِ.';
+        } else {
+          document.getElementById('budget-encouragement').textContent = leftInLimit >= 0
+            ? 'لا يزال لديك ' + fmtMoney(leftInLimit) + ' ضمن حد الإنفاق المخطط له.'
+            : 'لقد تجاوزت حد الإنفاق المخطط بمقدار ' + fmtMoney(Math.abs(leftInLimit)) + '.';
+        }
+
+        document.getElementById('summary-income-amt').textContent = fmtMoney(totalIncome);
+        document.getElementById('summary-expenses-amt').textContent = fmtMoney(totalExpenses);
+        document.getElementById('summary-savings-amt').textContent = fmtMoney(totalSavings);
+        var maxFlow = Math.max(totalIncome, totalExpenses, totalSavings);
+        document.getElementById('summary-income-bar').style.width = maxFlow > 0 ? Math.round((totalIncome / maxFlow) * 100) + '%' : '0%';
+        document.getElementById('summary-expenses-bar').style.width = maxFlow > 0 ? Math.round((totalExpenses / maxFlow) * 100) + '%' : '0%';
+        document.getElementById('summary-savings-bar').style.width = maxFlow > 0 ? Math.round((totalSavings / maxFlow) * 100) + '%' : '0%';
+
+        var catFilter = document.getElementById('filter-category').value;
+        var dateFilter = document.getElementById('filter-date').value;
+        var filtered = state.transactions.filter(function (t) {
+          var okCat = catFilter === 'All' || t.category === catFilter;
+          var okDate = !dateFilter || t.date === dateFilter;
+          return okCat && okDate;
+        });
+
+        var listEl = document.getElementById('transactions-list');
+        if (state.transactions.length === 0) {
+          listEl.innerHTML = '<div class="py-gutter-xl text-center text-on-surface-variant font-body text-body-md">لا توجد معاملات مسجلة بعد. ابدئي بإضافة مصروف أو دخل جديد.</div>';
+          return;
+        }
+        if (filtered.length === 0) {
+          listEl.innerHTML = '<div class="py-gutter-xl text-center text-on-surface-variant font-body text-body-md">لا توجد معاملات مطابقة للتصفية الحالية.</div>';
+          return;
+        }
+
+        listEl.innerHTML = filtered.map(function (t) {
+          var isIncome = t.type === 'income';
+          var icon = categoryIcons[t.category] || 'receipt';
+          var sign = isIncome ? '+' : '-';
+          var badgeClass = isIncome ? 'bg-success-container text-on-success-container' : 'bg-primary-container text-on-primary-container';
+          return '<div class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">' +
+            '<div class="flex items-center gap-gutter-md">' +
+              '<span class="w-10 h-10 rounded-full ' + badgeClass + ' inline-flex items-center justify-center shrink-0">' +
+                '<span class="material-symbols-outlined text-title-md" aria-hidden="true">' + icon + '</span>' +
+              '</span>' +
+              '<div>' +
+                '<p class="font-title text-title-md text-on-surface">' + t.title + '</p>' +
+                '<p class="font-label text-label-md text-on-surface-variant">' + t.category + ' · ' + t.date + '</p>' +
+              '</div>' +
+            '</div>' +
+            '<div class="flex items-center justify-between sm:justify-end gap-gutter-md">' +
+              '<span class="font-title text-title-md tabular-nums ' + (isIncome ? 'text-success' : 'text-on-surface') + '">' + sign + fmtMoney(t.amount) + '</span>' +
+              '<div class="flex items-center gap-gutter-xs">' +
+                '<button type="button" data-edit-id="' + t.id + '" aria-label="تعديل المعاملة" class="w-8 h-8 rounded-full bg-surface-muted text-on-surface hover:bg-primary-container inline-flex items-center justify-center">' +
+                  '<span class="material-symbols-outlined text-body-md" aria-hidden="true">edit</span>' +
+                '</button>' +
+                '<button type="button" data-del-id="' + t.id + '" aria-label="حذف المعاملة" class="w-8 h-8 rounded-full bg-surface-muted text-error hover:bg-error-container inline-flex items-center justify-center">' +
+                  '<span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span>' +
+                '</button>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+
+        listEl.querySelectorAll('[data-edit-id]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var id = btn.getAttribute('data-edit-id');
+            var tx = state.transactions.find(function (item) { return item.id === id; });
+            if (!tx) return;
+            openTxModal(tx.type, tx);
+          });
+        });
+
+        listEl.querySelectorAll('[data-del-id]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var id = btn.getAttribute('data-del-id');
+            state.transactions = state.transactions.filter(function (item) { return item.id !== id; });
+            saveState(state);
+            render();
+          });
+        });
+      }
+
+      var txModal = document.getElementById('tx-modal');
+      function openTxModal(type, existing) {
+        document.getElementById('tx-type').value = type;
+        document.getElementById('tx-id').value = existing ? existing.id : '';
+        document.getElementById('tx-modal-title').textContent = existing
+          ? 'تعديل المعاملة'
+          : (type === 'income' ? 'إضافة دخل' : 'إضافة مصروف');
+        document.getElementById('tx-title').value = existing ? existing.title : '';
+        document.getElementById('tx-amount').value = existing ? existing.amount : '';
+        document.getElementById('tx-date').value = existing ? existing.date : new Date().toISOString().slice(0, 10);
+        document.getElementById('tx-category').value = existing ? existing.category : (type === 'income' ? 'دخل' : 'الطعام');
+        txModal.hidden = false;
+      }
+
+      document.getElementById('btn-open-expense').addEventListener('click', function () { openTxModal('expense'); });
+      document.getElementById('btn-open-income').addEventListener('click', function () { openTxModal('income'); });
+      document.getElementById('btn-close-modal').addEventListener('click', function () { txModal.hidden = true; });
+      document.getElementById('btn-cancel-modal').addEventListener('click', function () { txModal.hidden = true; });
+
+      document.getElementById('tx-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var id = document.getElementById('tx-id').value;
+        var entry = {
+          id: id || ('t_' + Date.now()),
+          title: document.getElementById('tx-title').value.trim(),
+          amount: Number(document.getElementById('tx-amount').value),
+          date: document.getElementById('tx-date').value,
+          category: document.getElementById('tx-category').value,
+          type: document.getElementById('tx-type').value
+        };
+        if (id) {
+          state.transactions = state.transactions.map(function (t) { return t.id === id ? entry : t; });
+        } else {
+          state.transactions.unshift(entry);
+        }
+        saveState(state);
+        txModal.hidden = true;
+        render();
+      });
+
+      var salaryModal = document.getElementById('salary-modal');
+      document.getElementById('btn-edit-salary').addEventListener('click', function () {
+        document.getElementById('salary-input').value = state.profile.salary;
+        salaryModal.hidden = false;
+      });
+      document.getElementById('btn-close-salary').addEventListener('click', function () { salaryModal.hidden = true; });
+      document.getElementById('btn-cancel-salary').addEventListener('click', function () { salaryModal.hidden = true; });
+      document.getElementById('salary-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        state.profile.salary = Number(document.getElementById('salary-input').value);
+        saveState(state);
+        salaryModal.hidden = true;
+        render();
+      });
+
+      document.getElementById('filter-category').addEventListener('change', render);
+      document.getElementById('filter-date').addEventListener('change', render);
+      document.getElementById('btn-clear-filters').addEventListener('click', function () {
+        document.getElementById('filter-category').value = 'All';
+        document.getElementById('filter-date').value = '';
+        render();
+      });
+
+      render();
+    })();
+  </script>
+
+
+</body></html>

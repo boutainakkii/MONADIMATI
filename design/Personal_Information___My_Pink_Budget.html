@@ -1,0 +1,381 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معلوماتي الشخصية — ميزانيتي الوردية</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="16ed6c87a6267aa7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pastel-pink': '#F6DCE5',
+        'light-beige': '#F5EFE6',
+        'warm-cream': '#FFF9F3',
+        'dusty-rose': '#D99BAF',
+        'dark-brown': '#55434A',
+        'soft-white': '#FFFFFF',
+        'primary': '#824F61',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#D99BAF',
+        'on-primary-soft': '#340D1E',
+        'primary-container': '#F6DCE5',
+        'on-primary-container': '#4D2233',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#55434A',
+        'surface': '#FFF9F3',
+        'on-surface': '#55434A',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#55434A',
+        'surface-muted': '#F5EFE6',
+        'on-surface-muted': '#55434A',
+        'on-surface-variant': '#6D5960',
+        'outline': '#D9C0C9',
+        'outline-subtle': '#E7E2D9',
+        'success': '#3E6B48',
+        'on-success': '#FFFFFF',
+        'success-container': '#E4F2E6',
+        'on-success-container': '#1E3D25',
+        'warning': '#9A6324',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDF1DF',
+        'on-warning-container': '#4D2F0D',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Amiri"', 'sans-serif'],
+        'headline': ['"Amiri"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Cairo"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Desktop Sidebar -->
+    <aside class="hidden lg:flex lg:w-64 lg:shrink-0 bg-light-beige border-l border-outline-subtle min-h-screen flex-col justify-between p-gutter-lg">
+      <div class="flex flex-col gap-gutter-xl">
+        <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm text-on-surface">
+          <span class="w-10 h-10 rounded-full bg-gradient-to-br from-pastel-pink to-dusty-rose text-on-primary-soft inline-flex items-center justify-center shadow-sm">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"></path>
+            </svg>
+          </span>
+          <div>
+            <span class="font-headline text-headline-sm text-on-surface block">ميزانيتي الوردية</span>
+            <span class="font-label text-label-sm text-on-surface-variant block">مفكرة مالية شخصية</span>
+          </div>
+        </a>
+
+        <nav aria-label="التنقل الرئيسي" class="flex flex-col gap-gutter-xs">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span class="font-label text-label-lg">لوحة القيادة</span>
+          </a>
+          <a href="PersonalInformation.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary shadow-sm">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+            <span class="font-label text-label-lg">معلوماتي الشخصية</span>
+          </a>
+          <a href="../upcoming-expenses/UpcomingExpenses.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+            <span class="font-label text-label-lg">المصاريف القادمة</span>
+          </a>
+          <a href="../financial-map-reports/FinancialMapReports.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">pie_chart</span>
+            <span class="font-label text-label-lg">الخريطة والتقارير</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <div class="rounded-xl bg-gradient-to-br from-pastel-pink to-warm-cream border border-outline-subtle p-gutter-md">
+          <div class="flex items-center gap-gutter-xs text-primary mb-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+            <span class="font-label text-label-sm">رسالة تحفيزية</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface text-pretty">كل توفير صغير يصنع فرقاً!</p>
+        </div>
+
+        <a href="PersonalInformation.html" class="flex items-center gap-gutter-sm p-gutter-sm rounded-xl bg-surface-card border border-outline-subtle hover:border-primary-soft transition-colors duration-state-change">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSMEqkaYAgWbAfBP7qmKnScaAr56TjPTfrzWotaGzVvinfm2z6OCeIjypShicyLs5P_H1o6t8ForSAu0eQfJQZ9psm0zrAJTvxWcFWE9qtNboLlvceYcDepsjJ6__x7uDpDPeRi2dGQsWa2844eLKDzQinXEVCVmZUg0ihfrmJ_INIvNzT6Mnt0xyx_OeCVIUgUD8uAqoofAaOb2Eyk9lCQ9DNuIc3lMy4GFKA10qmQm7bjp8DsrNR" alt="الصورة الشخصية" class="w-10 h-10 rounded-full object-cover shrink-0" data-stitch-original-src="4f2ba96b7cd2b9f0===../../images/profile_avatar.jpg">
+          <div class="min-w-0">
+            <p class="font-label text-label-lg text-on-surface" id="sidebar-user-name">حسابي الشخصي</p>
+            <p class="font-label text-label-sm text-on-surface-variant" id="sidebar-currency-label">العملة: د.ج</p>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="lg:hidden bg-surface-card border-b border-outline-subtle px-gutter-md py-gutter-sm flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-8 h-8 rounded-full bg-gradient-to-br from-pastel-pink to-dusty-rose text-on-primary-soft inline-flex items-center justify-center">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"></path>
+            </svg>
+          </span>
+          <span class="font-headline text-headline-sm text-on-surface">ميزانيتي الوردية</span>
+        </div>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSMEqkaYAgWbAfBP7qmKnScaAr56TjPTfrzWotaGzVvinfm2z6OCeIjypShicyLs5P_H1o6t8ForSAu0eQfJQZ9psm0zrAJTvxWcFWE9qtNboLlvceYcDepsjJ6__x7uDpDPeRi2dGQsWa2844eLKDzQinXEVCVmZUg0ihfrmJ_INIvNzT6Mnt0xyx_OeCVIUgUD8uAqoofAaOb2Eyk9lCQ9DNuIc3lMy4GFKA10qmQm7bjp8DsrNR" alt="الصورة الشخصية" class="w-8 h-8 rounded-full object-cover border border-outline" data-stitch-original-src="4f2ba96b7cd2b9f0===../../images/profile_avatar.jpg">
+      </header>
+
+      <main class="flex-1 w-full max-w-4xl mx-auto px-gutter-md py-gutter-lg lg:px-gutter-xl lg:py-gutter-xl pb-24 lg:pb-gutter-xl flex flex-col gap-gutter-lg">
+        <!-- Header -->
+        <section class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-md">
+          <div>
+            <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-on-surface">معلوماتي الشخصية</h1>
+            <p class="font-body text-body-md text-on-surface-variant">إدارة بيانات حسابك، الراتب الشهري، وأهداف الادخار والإنفاق.</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <!-- COMPONENT: button-secondary -->
+            <button id="btn-edit-profile" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-primary-container text-on-primary-container border border-outline hover:bg-primary-soft hover:text-on-primary-soft transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">تعديل الملف الشخصي</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Profile Identity Banner -->
+        <section class="bg-gradient-to-br from-pastel-pink to-light-beige rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col sm:flex-row items-center gap-gutter-lg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSMEqkaYAgWbAfBP7qmKnScaAr56TjPTfrzWotaGzVvinfm2z6OCeIjypShicyLs5P_H1o6t8ForSAu0eQfJQZ9psm0zrAJTvxWcFWE9qtNboLlvceYcDepsjJ6__x7uDpDPeRi2dGQsWa2844eLKDzQinXEVCVmZUg0ihfrmJ_INIvNzT6Mnt0xyx_OeCVIUgUD8uAqoofAaOb2Eyk9lCQ9DNuIc3lMy4GFKA10qmQm7bjp8DsrNR" alt="الصورة الشخصية" class="w-24 h-24 rounded-full object-cover border-2 border-soft-white shadow-sm shrink-0" data-stitch-original-src="4f2ba96b7cd2b9f0===../../images/profile_avatar.jpg">
+          <div class="flex-1 text-center sm:text-right flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-md text-on-surface" id="profile-banner-name">أهلاً بكِ في مفكرتكِ</h2>
+            <p class="font-body text-body-md text-on-surface-variant" id="profile-banner-email">أضيفي بريدكِ الإلكتروني وإعداداتكِ المالية</p>
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-gutter-sm pt-gutter-xs">
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-card text-on-surface font-label text-label-md border border-outline-subtle" id="profile-banner-currency">العملة الافتراضية: د.ج</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-card text-on-primary-container font-label text-label-md border border-outline-subtle">كل توفير صغير يصنع فرقاً!</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Profile & Financial Settings Form -->
+        <form id="profile-form" class="bg-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between border-b border-outline-subtle pb-gutter-md">
+            <h3 class="font-headline text-headline-sm text-on-surface">الإعدادات الشخصية والمالية</h3>
+            <span id="save-toast" hidden class="px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">تم حفظ التغييرات!</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">الاسم الكامل</span>
+              <input id="field-name" type="text" required placeholder="أدخلي اسمك الكامل" class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-primary">
+            </label>
+
+            <!-- COMPONENT: input-field-icon -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">البريد الإلكتروني</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-on-surface-variant text-title-md absolute right-3 pointer-events-none" aria-hidden="true">mail</span>
+                <input id="field-email" type="email" required placeholder="name@example.com" class="w-full rounded-md bg-surface text-on-surface border border-outline pr-10 pl-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-primary">
+              </div>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface">الراتب الشهري</span>
+              <input id="field-salary" type="number" min="0" step="100" required placeholder="0" class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md tabular-nums focus:border-primary focus:ring-primary">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface">تاريخ استلام الراتب</span>
+              <input id="field-salary-date" type="text" required placeholder="مثال: اليوم 25 من كل شهر" class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-primary">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface">اختيار العملة</span>
+              <select id="field-currency" class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-primary">
+                <option value="د.ج" selected>DZD — دينار جزائري</option>
+                <option value="EUR">EUR — يورو</option>
+                <option value="USD">USD — دولار أمريكي</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface">هدف الادخار الشهري</span>
+              <input id="field-savings-goal" type="number" min="0" step="100" required placeholder="0" class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md tabular-nums focus:border-primary focus:ring-primary">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs md:col-span-2">
+              <span class="font-label text-label-md text-on-surface">الحد الأقصى للإنفاق الشهري</span>
+              <input id="field-spending-limit" type="number" min="0" step="100" required placeholder="0" class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md tabular-nums focus:border-primary focus:ring-primary">
+            </label>
+          </div>
+
+          <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+            <!-- COMPONENT: button-primary -->
+            <button id="btn-save-profile" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary shadow-sm hover:bg-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">حفظ التغييرات</span>
+            </button>
+          </div>
+        </form>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav aria-label="التنقل على الجوال" class="fixed bottom-0 inset-x-0 z-40 bg-surface-card border-t border-outline-subtle px-gutter-sm py-gutter-xs flex items-center justify-around lg:hidden">
+    <a href="../dashboard/Dashboard.html" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+      <span class="font-label text-label-sm">الرئيسية</span>
+    </a>
+    <a href="PersonalInformation.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-primary">
+      <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+      <span class="font-label text-label-sm">حسابي</span>
+    </a>
+    <a href="../upcoming-expenses/UpcomingExpenses.html" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_month</span>
+      <span class="font-label text-label-sm">القادمة</span>
+    </a>
+    <a href="../financial-map-reports/FinancialMapReports.html" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">pie_chart</span>
+      <span class="font-label text-label-sm">التقارير</span>
+    </a>
+  </nav>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = 'my_pink_budget_ar_v1';
+      var DEFAULT_STATE = {
+        profile: {
+          name: '',
+          email: '',
+          salary: 0,
+          salaryDate: '',
+          currency: 'د.ج',
+          savingsGoal: 0,
+          spendingLimit: 0
+        },
+        transactions: [],
+        savingsDeposits: 0,
+        upcoming: []
+      };
+
+      function loadState() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return JSON.parse(JSON.stringify(DEFAULT_STATE));
+      }
+
+      function saveState(next) {
+        state = next;
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      var state = loadState();
+
+      function populate() {
+        document.getElementById('field-name').value = state.profile.name || '';
+        document.getElementById('field-email').value = state.profile.email || '';
+        document.getElementById('field-salary').value = state.profile.salary ? state.profile.salary : '';
+        document.getElementById('field-salary-date').value = state.profile.salaryDate || '';
+        document.getElementById('field-currency').value = state.profile.currency || 'د.ج';
+        document.getElementById('field-savings-goal').value = state.profile.savingsGoal ? state.profile.savingsGoal : '';
+        document.getElementById('field-spending-limit').value = state.profile.spendingLimit ? state.profile.spendingLimit : '';
+
+        document.getElementById('profile-banner-name').textContent = state.profile.name || 'أهلاً بكِ في مفكرتكِ';
+        document.getElementById('profile-banner-email').textContent = state.profile.email || 'أضيفي بريدكِ الإلكتروني وإعداداتكِ المالية';
+        document.getElementById('profile-banner-currency').textContent = 'العملة الافتراضية: ' + (state.profile.currency || 'د.ج');
+        document.getElementById('sidebar-user-name').textContent = state.profile.name || 'حسابي الشخصي';
+        document.getElementById('sidebar-currency-label').textContent = 'العملة: ' + (state.profile.currency || 'د.ج');
+      }
+
+      document.getElementById('btn-edit-profile').addEventListener('click', function () {
+        document.getElementById('field-name').focus();
+      });
+
+      document.getElementById('profile-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        state.profile.name = document.getElementById('field-name').value.trim();
+        state.profile.email = document.getElementById('field-email').value.trim();
+        state.profile.salary = Number(document.getElementById('field-salary').value);
+        state.profile.salaryDate = document.getElementById('field-salary-date').value.trim();
+        state.profile.currency = document.getElementById('field-currency').value;
+        state.profile.savingsGoal = Number(document.getElementById('field-savings-goal').value);
+        state.profile.spendingLimit = Number(document.getElementById('field-spending-limit').value);
+        saveState(state);
+        populate();
+        var toast = document.getElementById('save-toast');
+        toast.hidden = false;
+        setTimeout(function () { toast.hidden = true; }, 2500);
+      });
+
+      populate();
+    })();
+  </script>
+
+
+</body></html>

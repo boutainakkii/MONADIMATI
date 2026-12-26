@@ -1,0 +1,523 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المصاريف القادمة — ميزانيتي الوردية</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="16ed6c87a6267aa7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pastel-pink': '#F6DCE5',
+        'light-beige': '#F5EFE6',
+        'warm-cream': '#FFF9F3',
+        'dusty-rose': '#D99BAF',
+        'dark-brown': '#55434A',
+        'soft-white': '#FFFFFF',
+        'primary': '#824F61',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#D99BAF',
+        'on-primary-soft': '#340D1E',
+        'primary-container': '#F6DCE5',
+        'on-primary-container': '#4D2233',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#55434A',
+        'surface': '#FFF9F3',
+        'on-surface': '#55434A',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#55434A',
+        'surface-muted': '#F5EFE6',
+        'on-surface-muted': '#55434A',
+        'on-surface-variant': '#6D5960',
+        'outline': '#D9C0C9',
+        'outline-subtle': '#E7E2D9',
+        'success': '#3E6B48',
+        'on-success': '#FFFFFF',
+        'success-container': '#E4F2E6',
+        'on-success-container': '#1E3D25',
+        'warning': '#9A6324',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDF1DF',
+        'on-warning-container': '#4D2F0D',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Amiri"', 'sans-serif'],
+        'headline': ['"Amiri"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Cairo"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Desktop Sidebar -->
+    <aside class="hidden lg:flex lg:w-64 lg:shrink-0 bg-light-beige border-l border-outline-subtle min-h-screen flex-col justify-between p-gutter-lg">
+      <div class="flex flex-col gap-gutter-xl">
+        <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm text-on-surface">
+          <span class="w-10 h-10 rounded-full bg-gradient-to-br from-pastel-pink to-dusty-rose text-on-primary-soft inline-flex items-center justify-center shadow-sm">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"></path>
+            </svg>
+          </span>
+          <div>
+            <span class="font-headline text-headline-sm text-on-surface block">ميزانيتي الوردية</span>
+            <span class="font-label text-label-sm text-on-surface-variant block">مفكرة مالية شخصية</span>
+          </div>
+        </a>
+
+        <nav aria-label="التنقل الرئيسي" class="flex flex-col gap-gutter-xs">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span class="font-label text-label-lg">لوحة القيادة</span>
+          </a>
+          <a href="../personal-information/PersonalInformation.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span class="font-label text-label-lg">معلوماتي الشخصية</span>
+          </a>
+          <a href="UpcomingExpenses.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary shadow-sm">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">calendar_month</span>
+            <span class="font-label text-label-lg">المصاريف القادمة</span>
+          </a>
+          <a href="../financial-map-reports/FinancialMapReports.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">pie_chart</span>
+            <span class="font-label text-label-lg">الخريطة والتقارير</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <div class="rounded-xl bg-gradient-to-br from-pastel-pink to-warm-cream border border-outline-subtle p-gutter-md">
+          <div class="flex items-center gap-gutter-xs text-primary mb-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+            <span class="font-label text-label-sm">رسالة تحفيزية</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface text-pretty">كل توفير صغير يصنع فرقاً!</p>
+        </div>
+
+        <a href="../personal-information/PersonalInformation.html" class="flex items-center gap-gutter-sm p-gutter-sm rounded-xl bg-surface-card border border-outline-subtle hover:border-primary-soft transition-colors duration-state-change">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSMEqkaYAgWbAfBP7qmKnScaAr56TjPTfrzWotaGzVvinfm2z6OCeIjypShicyLs5P_H1o6t8ForSAu0eQfJQZ9psm0zrAJTvxWcFWE9qtNboLlvceYcDepsjJ6__x7uDpDPeRi2dGQsWa2844eLKDzQinXEVCVmZUg0ihfrmJ_INIvNzT6Mnt0xyx_OeCVIUgUD8uAqoofAaOb2Eyk9lCQ9DNuIc3lMy4GFKA10qmQm7bjp8DsrNR" alt="الصورة الشخصية" class="w-10 h-10 rounded-full object-cover shrink-0" data-stitch-original-src="4f2ba96b7cd2b9f0===../../images/profile_avatar.jpg">
+          <div class="min-w-0">
+            <p class="font-label text-label-lg text-on-surface" id="sidebar-user-name">حسابي الشخصي</p>
+            <p class="font-label text-label-sm text-on-surface-variant" id="sidebar-currency-label">العملة: د.ج</p>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="lg:hidden bg-surface-card border-b border-outline-subtle px-gutter-md py-gutter-sm flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-8 h-8 rounded-full bg-gradient-to-br from-pastel-pink to-dusty-rose text-on-primary-soft inline-flex items-center justify-center">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"></path>
+            </svg>
+          </span>
+          <span class="font-headline text-headline-sm text-on-surface">ميزانيتي الوردية</span>
+        </div>
+        <a href="../personal-information/PersonalInformation.html" aria-label="معلوماتي الشخصية">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSMEqkaYAgWbAfBP7qmKnScaAr56TjPTfrzWotaGzVvinfm2z6OCeIjypShicyLs5P_H1o6t8ForSAu0eQfJQZ9psm0zrAJTvxWcFWE9qtNboLlvceYcDepsjJ6__x7uDpDPeRi2dGQsWa2844eLKDzQinXEVCVmZUg0ihfrmJ_INIvNzT6Mnt0xyx_OeCVIUgUD8uAqoofAaOb2Eyk9lCQ9DNuIc3lMy4GFKA10qmQm7bjp8DsrNR" alt="الصورة الشخصية" class="w-8 h-8 rounded-full object-cover border border-outline" data-stitch-original-src="4f2ba96b7cd2b9f0===../../images/profile_avatar.jpg">
+        </a>
+      </header>
+
+      <main class="flex-1 w-full max-w-6xl mx-auto px-gutter-md py-gutter-lg lg:px-gutter-xl lg:py-gutter-xl pb-24 lg:pb-gutter-xl flex flex-col gap-gutter-lg">
+        <!-- Header -->
+        <section class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-md">
+          <div>
+            <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-on-surface">المصاريف القادمة</h1>
+            <p class="font-body text-body-md text-on-surface-variant">خطّطي لالتزاماتك المستقبلية بهدوء وتعرّفي على الرصيد المتاح بعدها.</p>
+          </div>
+          <!-- COMPONENT: button-with-icon -->
+          <button id="btn-open-upcoming" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary shadow-sm hover:bg-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">إضافة مصروف قادم</span>
+          </button>
+        </section>
+
+        <!-- Approaching Payment Notification Banner -->
+        <section id="due-notification" hidden class="rounded-xl bg-warning-container text-on-warning-container border border-outline-subtle p-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">notifications_active</span>
+            <p class="font-body text-body-md" id="due-notification-text"></p>
+          </div>
+        </section>
+
+        <!-- Summary Cards -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+          <article class="h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between">
+              <h2 class="font-label text-label-lg text-on-surface-variant">إجمالي المصاريف المتوقعة</h2>
+              <span class="w-9 h-9 rounded-full bg-primary-container text-on-primary-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">event_upcoming</span>
+              </span>
+            </header>
+            <p class="font-headline text-headline-lg text-on-surface tabular-nums" id="total-expected-value">0 د.ج</p>
+            <p class="font-body text-body-md text-on-surface-variant" id="unpaid-count-note">0 مصاريف غير مدفوعة</p>
+          </article>
+
+          <article class="h-full bg-gradient-to-br from-pastel-pink to-light-beige rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between">
+              <h2 class="font-label text-label-lg text-on-primary-container">المتبقي بعد المصاريف المخططة</h2>
+              <span class="w-9 h-9 rounded-full bg-surface-card text-primary inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+              </span>
+            </header>
+            <p class="font-headline text-headline-lg text-on-surface tabular-nums" id="remaining-after-planned">0 د.ج</p>
+            <p class="font-body text-body-md text-on-surface-variant">الرصيد المتاح بعد خصم الفواتير القادمة</p>
+          </article>
+
+          <article class="h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between">
+              <h2 class="font-label text-label-lg text-on-surface-variant">تم دفعه هذا الشهر</h2>
+              <span class="w-9 h-9 rounded-full bg-success-container text-on-success-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+              </span>
+            </header>
+            <p class="font-headline text-headline-lg text-on-surface tabular-nums" id="paid-total-value">0 د.ج</p>
+            <p class="font-body text-body-md text-on-surface-variant">مصاريف مسددة</p>
+          </article>
+        </section>
+
+        <!-- Calendar + Planned List -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <!-- Upcoming Payment Calendar -->
+          <article class="lg:col-span-5 bg-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-sm text-on-surface">تقويم الدفعات القادمة</h2>
+              <span class="font-label text-label-md text-on-surface-variant">ديسمبر 2026</span>
+            </div>
+            <div class="grid grid-cols-7 gap-gutter-xs text-center font-label text-label-sm text-on-surface-variant">
+              <span>ن</span><span>ث</span><span>ر</span><span>خ</span><span>ج</span><span>س</span><span>ح</span>
+            </div>
+            <div id="calendar-grid" class="grid grid-cols-7 gap-gutter-xs text-center"></div>
+            <div class="flex items-center gap-gutter-md text-label-sm font-label text-on-surface-variant pt-gutter-xs border-t border-outline-subtle">
+              <span class="inline-flex items-center gap-gutter-xs"><span class="w-2.5 h-2.5 rounded-full bg-primary"></span> موعد استحقاق</span>
+              <span class="inline-flex items-center gap-gutter-xs"><span class="w-2.5 h-2.5 rounded-full bg-pastel-pink border border-outline"></span> اليوم (26)</span>
+            </div>
+          </article>
+
+          <!-- Planned Expenses List -->
+          <article class="lg:col-span-7 bg-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-sm text-on-surface">قائمة المصاريف المخططة</h2>
+              <span class="font-label text-label-md text-on-surface-variant" id="planned-list-count">0 بنود</span>
+            </div>
+            <div id="upcoming-list" class="flex flex-col divide-y divide-outline-subtle"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav aria-label="التنقل على الجوال" class="fixed bottom-0 inset-x-0 z-40 bg-surface-card border-t border-outline-subtle px-gutter-sm py-gutter-xs flex items-center justify-around lg:hidden">
+    <a href="../dashboard/Dashboard.html" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+      <span class="font-label text-label-sm">الرئيسية</span>
+    </a>
+    <a href="../personal-information/PersonalInformation.html" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+      <span class="font-label text-label-sm">حسابي</span>
+    </a>
+    <a href="UpcomingExpenses.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-primary">
+      <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">calendar_month</span>
+      <span class="font-label text-label-sm">القادمة</span>
+    </a>
+    <a href="../financial-map-reports/FinancialMapReports.html" class="flex flex-col items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-lg text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">pie_chart</span>
+      <span class="font-label text-label-sm">التقارير</span>
+    </a>
+  </nav>
+
+  <!-- Add Upcoming Expense Modal -->
+  <div id="upcoming-modal" hidden class="fixed inset-0 z-50 bg-dark-brown/40 flex items-center justify-center p-gutter-md">
+    <div class="bg-surface-card rounded-xl border border-outline-subtle shadow-lg w-full max-w-md p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h3 class="font-headline text-headline-md text-on-surface">تخطيط مصروف قادم</h3>
+        <button id="btn-close-upcoming" type="button" aria-label="إغلاق النافذة" class="w-9 h-9 rounded-full bg-surface-muted text-on-surface inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <form id="upcoming-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-surface">اسم المصروف</span>
+          <input id="up-name" type="text" required placeholder="مثال: اشتراك الإنترنت" class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-primary">
+        </label>
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface">المبلغ (د.ج)</span>
+            <input id="up-amount" type="number" min="1" required placeholder="3500" class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md tabular-nums focus:border-primary focus:ring-primary">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface">تاريخ الدفع المتوقع</span>
+            <input id="up-date" type="date" required value="2026-12-29" class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-primary">
+          </label>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface">الفئة</span>
+            <select id="up-category" class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-primary">
+              <option value="الفواتير">الفواتير</option>
+              <option value="الإيجار">الإيجار</option>
+              <option value="الطعام">الطعام</option>
+              <option value="المواصلات">المواصلات</option>
+              <option value="التسوق">التسوق</option>
+              <option value="التعليم">التعليم</option>
+              <option value="الصحة">الصحة</option>
+              <option value="الترفيه">الترفيه</option>
+              <option value="أخرى">أخرى</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface">الأولوية</span>
+            <select id="up-priority" class="w-full rounded-md bg-surface text-on-surface border border-outline px-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-primary">
+              <option value="عالية">عالية</option>
+              <option value="متوسطة" selected>متوسطة</option>
+              <option value="منخفضة">منخفضة</option>
+            </select>
+          </label>
+        </div>
+        <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+          <button id="btn-cancel-upcoming" type="button" class="px-gutter-lg py-gutter-sm rounded-full bg-surface-muted text-on-surface font-label text-label-lg">إلغاء</button>
+          <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg shadow-sm">إضافة للخطة</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = 'my_pink_budget_ar_v1';
+      var DEFAULT_STATE = {
+        profile: { name: '', salary: 0, currency: 'د.ج' },
+        transactions: [],
+        savingsDeposits: 0,
+        upcoming: []
+      };
+
+      function loadState() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return JSON.parse(JSON.stringify(DEFAULT_STATE));
+      }
+
+      function saveState(next) {
+        state = next;
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      var state = loadState();
+      function fmtMoney(n) {
+        return Number(n || 0).toLocaleString('en-US') + ' ' + (state.profile.currency || 'د.ج');
+      }
+
+      function renderCalendar() {
+        var grid = document.getElementById('calendar-grid');
+        var dueDays = {};
+        state.upcoming.forEach(function (item) {
+          if (item.date && item.date.indexOf('2026-12-') === 0 && item.status === 'غير مدفوع') {
+            dueDays[parseInt(item.date.slice(8, 10), 10)] = true;
+          }
+        });
+        var cells = [];
+        cells.push('<span></span>');
+        for (var d = 1; d <= 31; d++) {
+          var isToday = d === 26;
+          var isDue = !!dueDays[d];
+          var cls = 'h-9 rounded-lg flex flex-col items-center justify-center font-label text-label-md tabular-nums ';
+          if (isDue) cls += 'bg-primary text-on-primary shadow-sm';
+          else if (isToday) cls += 'bg-pastel-pink text-on-primary-container border border-outline';
+          else cls += 'text-on-surface hover:bg-surface-muted';
+          cells.push('<div class="' + cls + '">' + d + '</div>');
+        }
+        grid.innerHTML = cells.join('');
+      }
+
+      function render() {
+        document.getElementById('sidebar-user-name').textContent = state.profile.name || 'حسابي الشخصي';
+        document.getElementById('sidebar-currency-label').textContent = 'العملة: ' + (state.profile.currency || 'د.ج');
+
+        var totalExpenses = state.transactions
+          .filter(function (t) { return t.type === 'expense'; })
+          .reduce(function (s, t) { return s + Number(t.amount); }, 0);
+        var extraIncome = state.transactions
+          .filter(function (t) { return t.type === 'income'; })
+          .reduce(function (s, t) { return s + Number(t.amount); }, 0);
+        var currentAvailable = Number(state.profile.salary || 0) + extraIncome - totalExpenses - Number(state.savingsDeposits || 0);
+
+        var unpaid = state.upcoming.filter(function (u) { return u.status === 'غير مدفوع'; });
+        var paid = state.upcoming.filter(function (u) { return u.status === 'مدفوع'; });
+        var expectedSum = unpaid.reduce(function (s, u) { return s + Number(u.amount); }, 0);
+        var paidSum = paid.reduce(function (s, u) { return s + Number(u.amount); }, 0);
+
+        var dueBanner = document.getElementById('due-notification');
+        if (unpaid.length > 0) {
+          var names = unpaid.slice(0, 2).map(function (u) { return u.name; }).join('، ');
+          document.getElementById('due-notification-text').textContent = 'تنبيه: لديك ' + unpaid.length + ' مصاريف غير مدفوعة قادمة: ' + names + '.';
+          dueBanner.hidden = false;
+        } else {
+          dueBanner.hidden = true;
+        }
+
+        document.getElementById('total-expected-value').textContent = fmtMoney(expectedSum);
+        document.getElementById('unpaid-count-note').textContent = unpaid.length + ' مصاريف غير مدفوعة';
+        document.getElementById('remaining-after-planned').textContent = fmtMoney(currentAvailable - expectedSum);
+        document.getElementById('paid-total-value').textContent = fmtMoney(paidSum);
+        document.getElementById('planned-list-count').textContent = state.upcoming.length + ' بنود';
+
+        var listEl = document.getElementById('upcoming-list');
+        if (state.upcoming.length === 0) {
+          listEl.innerHTML = '<div class="py-gutter-xl text-center text-on-surface-variant font-body text-body-md">لا توجد مصاريف قادمة مخططة بعد. أضيفي التزاماتكِ القادمة لتنظيم ميزانيتكِ.</div>';
+          renderCalendar();
+          return;
+        }
+
+        listEl.innerHTML = state.upcoming.map(function (u) {
+          var isPaid = u.status === 'مدفوع';
+          var prioBadge = u.priority === 'عالية'
+            ? 'bg-error-container text-on-error-container'
+            : (u.priority === 'متوسطة' ? 'bg-warning-container text-on-warning-container' : 'bg-surface-muted text-on-surface-variant');
+          var statusBadge = isPaid ? 'bg-success-container text-on-success-container' : 'bg-primary-container text-on-primary-container';
+          return '<div class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">' +
+            '<div class="flex flex-col gap-gutter-xs">' +
+              '<div class="flex flex-wrap items-center gap-gutter-xs">' +
+                '<span class="font-title text-title-md text-on-surface">' + u.name + '</span>' +
+                '<span class="px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm ' + prioBadge + '">' + u.priority + '</span>' +
+              '</div>' +
+              '<span class="font-label text-label-md text-on-surface-variant">' + u.category + ' · الاستحقاق ' + u.date + '</span>' +
+            '</div>' +
+            '<div class="flex items-center justify-between sm:justify-end gap-gutter-sm">' +
+              '<span class="font-title text-title-md text-on-surface tabular-nums">' + fmtMoney(u.amount) + '</span>' +
+              '<button type="button" data-toggle-id="' + u.id + '" class="px-gutter-md py-gutter-xs rounded-full font-label text-label-sm ' + statusBadge + '">' + u.status + '</button>' +
+              '<button type="button" data-del-up="' + u.id + '" aria-label="حذف المصروف المخطط" class="w-8 h-8 rounded-full bg-surface-muted text-error hover:bg-error-container inline-flex items-center justify-center">' +
+                '<span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span>' +
+              '</button>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+
+        listEl.querySelectorAll('[data-toggle-id]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var id = btn.getAttribute('data-toggle-id');
+            state.upcoming = state.upcoming.map(function (item) {
+              if (item.id === id) item.status = item.status === 'مدفوع' ? 'غير مدفوع' : 'مدفوع';
+              return item;
+            });
+            saveState(state);
+            render();
+          });
+        });
+
+        listEl.querySelectorAll('[data-del-up]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var id = btn.getAttribute('data-del-up');
+            state.upcoming = state.upcoming.filter(function (item) { return item.id !== id; });
+            saveState(state);
+            render();
+          });
+        });
+
+        renderCalendar();
+      }
+
+      var modal = document.getElementById('upcoming-modal');
+      document.getElementById('btn-open-upcoming').addEventListener('click', function () { modal.hidden = false; });
+      document.getElementById('btn-close-upcoming').addEventListener('click', function () { modal.hidden = true; });
+      document.getElementById('btn-cancel-upcoming').addEventListener('click', function () { modal.hidden = true; });
+
+      document.getElementById('upcoming-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        state.upcoming.unshift({
+          id: 'u_' + Date.now(),
+          name: document.getElementById('up-name').value.trim(),
+          amount: Number(document.getElementById('up-amount').value),
+          date: document.getElementById('up-date').value,
+          category: document.getElementById('up-category').value,
+          priority: document.getElementById('up-priority').value,
+          status: 'غير مدفوع'
+        });
+        saveState(state);
+        modal.hidden = true;
+        render();
+      });
+
+      render();
+    })();
+  </script>
+
+
+</body></html>
